@@ -1,0 +1,17 @@
+{
+    "version":  "1.0.0",
+    "downloadUrl":  "https://github.com/Encalno/yandere-multiplayer-updates/releases/download/v1.0.0/YandereSimulator-1.0.0-base.zip",
+    "sha256":  "80cdb47640a4b61c6b026dffeed9ea897e75a788d7260ef156169be2655a0d8f",
+    "executable":  "YandereSimulator.exe",
+    "releaseNotes":  "Premiere version",
+    "largeFiles":  [
+                       {
+                           "path":  "YandereSimulator_Data/data.unity3d",
+                           "parts":  [
+                                         "https://github.com/Encalno/yandere-multiplayer-updates/releases/download/v1.0.0/YandereSimulator_Data_data.unity3d.1.0.0.part001",
+                                         "https://github.com/Encalno/yandere-multiplayer-updates/releases/download/v1.0.0/YandereSimulator_Data_data.unity3d.1.0.0.part002"
+                                     ],
+                           "sha256":  "a8074b59599e489fb32a978ded2e78f466700025b968e63863219f5919f7eaf0"
+                       }
+                   ]
+}
